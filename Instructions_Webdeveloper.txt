@@ -1,0 +1,5 @@
+Web Developer
+1. Have included all the html pages required for the site, Referring index.html, configure links and get the site working locally
+2. Add another button next to "Day 1 - WTMA Introduction" as "week1", link this and include some content for this page
+3. Upload the site to GitHub and generate a sharable link of your site.
+4. Configure Git bash so that the whenever pages get updated the change is pushed to ur GitHub site.
